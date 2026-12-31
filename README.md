@@ -1,59 +1,74 @@
 # TechStore
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.11.
+<p align="center">
+  <img src="./public/logo-branca.PNG" alt="TechStore" width="220">
+</p>
 
-## Development server
+<p align="center">
+  Loja virtual de produtos de tecnologia desenvolvida com Angular.
+</p>
 
-To start a local development server, run:
+## Sobre o projeto
 
-```bash
-ng serve
-```
+**TechStore** é uma aplicação web para consulta e gerenciamento de produtos tecnológicos. O projeto oferece catálogo público, carrinho de compras, autenticação de demonstração e área administrativa protegida para cadastro, edição e exclusão de produtos.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Este projeto foi desenvolvido com Angular 21 e utiliza JSON Server como API REST local para persistência dos dados.
 
-## Code scaffolding
+## Funcionalidades
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+- Listagem de produtos com imagens, descrição e informações de estoque
+- Visualização individual dos produtos
+- Carrinho de compras
+- Cálculo de subtotal, frete e total
+- Persistência do carrinho no `localStorage`
+- Área de login
+- Controle de acesso administrativo
+- Cadastro de novos produtos
+- Edição de produtos existentes
+- Exclusão de produtos
+- Layout responsivo
+- Página inicial com destaques e categorias
 
-```bash
-ng generate component component-name
-```
+## Tecnologias
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+- Angular 21
+- TypeScript
+- RxJS
+- HTML5
+- CSS3
+- JSON Server
+- Vitest
+- Prettier
 
-```bash
-ng generate --help
-```
+## Estrutura do projeto
 
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+```text
+TechStore/
+├── backend/
+│   ├── db.json
+│   └── packege.json
+├── public/
+│   ├── home.PNG
+│   ├── logo-branca.PNG
+│   └── favicon.ico
+├── src/
+│   └── app/
+│       ├── componentes/
+│       │   ├── carrinho/
+│       │   ├── gerenciar-alterar-produtos/
+│       │   ├── gerenciar-produtos-novos/
+│       │   ├── gerenciar-produtos/
+│       │   ├── home/
+│       │   ├── login/
+│       │   ├── produto-card/
+│       │   └── produtos/
+│       ├── core/
+│       │   ├── guards/
+│       │   ├── services/
+│       │   └── types/
+│       └── shared/
+│           ├── footer/
+│           └── navbar/
+├── angular.json
+├── package.json
+└── README.md
